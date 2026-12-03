@@ -1,19 +1,19 @@
-Copy selected text to file
-   1. Select text in visual mode
-   2. :'<,'>!tee out.txt
+- Copy selected text to file
+  1. Select text in visual mode
+  2. :'<,'>!tee out.txt
 
-Insert dashes and tab at line beginning for four lines
-	:,+3s/^/--\t
+Insert dashes and tab at line beginning for four lines `,+3s/^/--\t`
 
 Commands {{{1
 # Commands
 
 Edit command layout. [] indicates optional
-    [count] {operator} {[count] motion|text object}
+  - [count] {operator} {[count] motion|text object}
 
-Edit tips:
-"object-action" selection: 
-   vipd - visually select and delete para
+
+- Edit tips:
+  - "object-action" selection
+  - vipd - visually select and delete para
 
 
 Help {{{1
